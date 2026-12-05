@@ -1,0 +1,27 @@
+﻿# --- Dataset Besar (Tidak Diunggah ke GitHub) ---
+data_mentah/
+dataset_asli/
+
+# --- Direktori & File Hasil Generate Otomatis ---
+outputs/
+gambar/
+*.npy
+*.npz
+*.pkl
+*.joblib
+
+# --- Python Cache & Virtual Environment ---
+__pycache__/
+*.py[cod]
+*.class
+venv/
+.venv/
+env/
+
+# --- Jupyter Notebook Checkpoints ---
+.ipynb_checkpoints/
+
+# --- Editor & Sistem Operasi ---
+.vscode/
+.DS_Store
+Thumbs.db
