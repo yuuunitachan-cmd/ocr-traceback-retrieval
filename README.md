@@ -110,8 +110,8 @@ pip install -r requirements.txt
 
 ## Penulis
 
-* **Yunita Muthmainnah Ibrahim**
-  **Sulfiana**
+* **Yunita Muthmainnah Ibrahim,**
+  **Sulfiana,**
   **Farel Muslimin**
   Program Studi Teknik Komputer (Konsentrasi Sistem Cerdas)  
   Universitas Negeri Makassar
